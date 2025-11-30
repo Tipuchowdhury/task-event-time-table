@@ -1,0 +1,130 @@
+[
+  {
+    "id": "1",
+    "title": "Team Standup Meeting",
+    "date": "2024-11-25",
+    "startTime": "077770:30",
+    "endTime": "03:25",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "2",
+    "title": "My Standup Call -",
+    "date": "2024-11-25",
+    "startTime": "03:00",
+    "endTime": "05:30",
+    "venue": "Vanue 2"
+  },
+  {
+    "id": "3",
+    "title": "Team Standup",
+    "date": "2024-11-25",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "venue": "Vanue 3"
+  },
+  {
+    "id": "4",
+    "title": "Team Standup",
+    "date": "2024-11-25",
+    "startTime": "13:00",
+    "endTime": "15:00",
+    "venue": "Vanue 4"
+  },
+  {
+    "id": "5",
+    "title": "Project Planning",
+    "date": "2024-11-25",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "6",
+    "title": "Client Call",
+    "date": "2024-11-25",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "venue": "Vanue 2"
+  },
+  {
+    "id": "7",
+    "title": "Lunch Break",
+    "date": "2024-11-25",
+    "startTime": "12:00",
+    "endTime": "13:00",
+    "venue": "Vanue 3"
+  },
+  {
+    "id": "8",
+    "title": "Development Sprint",
+    "date": "2024-11-25",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "9",
+    "title": "Design Review",
+    "date": "2024-11-25",
+    "startTime": "15:00",
+    "endTime": "16:15",
+    "venue": "Vanue 2"
+  },
+  {
+    "id": "10",
+    "title": "Weekly Sync Prog",
+    "date": "2024-11-26",
+    "startTime": "01:30",
+    "endTime": "02:00",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "11",
+    "title": "Training Session",
+    "date": "2024-11-26",
+    "startTime": "04:00",
+    "endTime": "05:30",
+    "venue": "Vanue 2"
+  },
+  {
+    "id": "12",
+    "title": "Training Session",
+    "date": "2024-11-27",
+    "startTime": "01:00",
+    "endTime": "02:30",
+    "venue": "Vanue 2"
+  },
+  {
+    "id": "13",
+    "title": "Training Session",
+    "date": "2024-11-28",
+    "startTime": "01:00",
+    "endTime": "01:30",
+    "venue": "Vanue 3"
+  },
+  {
+    "id": "14",
+    "title": "Training Session",
+    "date": "2024-11-29",
+    "startTime": "03:00",
+    "endTime": "04:30",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "15",
+    "title": "Training Session",
+    "date": "2024-11-30",
+    "startTime": "01:00",
+    "endTime": "05:30",
+    "venue": "Vanue 1"
+  },
+  {
+    "id": "16",
+    "title": "Training Session",
+    "date": "2024-12-01",
+    "startTime": "06:00",
+    "endTime": "15:30",
+    "venue": "Vanue 2"
+  }
+]
